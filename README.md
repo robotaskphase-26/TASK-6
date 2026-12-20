@@ -100,6 +100,8 @@ A concise YOLO project: develop a computer-vision system to detect hands and cla
 
 - Pretrained COCO models do not include `rock`, `paper`, or `scissors` classes, so fine-tuning on a custom or public hand-gesture dataset is required.
 - Include diverse backgrounds, lighting conditions, hand angles, and negative (no-hand) samples in the dataset to improve generalization.
+- Ensure that training and validation datasets contain diverse and representative samples.
+- Do not use the same images in both training and validation splits.
 - Prioritize stable gesture locking and accurate scorekeeping over raw frame rate.
 ---
 ## 📝 Deliverables
@@ -140,4 +142,4 @@ YourRepoName/
 │       └── rps_detection.py             # (or .ipynb)
 ```
 ---
-📌 **Deadline:** **[4th january]**
+📌 **Deadline:** **4th january**
