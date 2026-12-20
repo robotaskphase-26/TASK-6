@@ -7,6 +7,7 @@
 
 A concise OpenCV project: develop a computer-vision system to detect football players and the football in the provided video. The system should process the video frame by frame and draw bounding boxes around all detected players and the ball.
 A concise YOLO project: develop a computer-vision system to detect hands and classify Rock, Paper, and Scissors gestures in real time from a webcam or video feed. The system should process frames continuously, draw bounding boxes around detected hands, and maintain a live game score.
+
 ---
 
 ## 🎯 openCV task Objectives
