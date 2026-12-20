@@ -62,7 +62,7 @@ A concise YOLO project: develop a computer-vision system to detect hands and cla
 ---
 
 ## 🎯 Objectives Task — YOLO (Rock-Paper-Scissors Detection & Scorekeeper)
-- [YOLO Task pdf](data/YOLO%20task.pdf) → Contains objectives and suggestions for YOLO task
+- [YOLO Task pdf](data/YOLO%20task.pdf) → Contains objectives, suggestions and restrictions for YOLO task. Go through it properly
 
 
 ## ⚙️ Implementation Requirements
