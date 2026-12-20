@@ -4,13 +4,14 @@
   <img src="https://viso.ai/wp-content/uploads/2024/10/OPENCV.png" alt="OpenCV logo" width="500"/>
 </p>
 
-A concise OpenCV project: develop a computer-vision system to detect football players and the football in the provided video. The system should process the video frame by frame and draw bounding boxes around all detected players and the ball.
 
+A concise OpenCV project: develop a computer-vision system to detect football players and the football in the provided video. The system should process the video frame by frame and draw bounding boxes around all detected players and the ball.
+A concise YOLO project: develop a computer-vision system to detect hands and classify Rock, Paper, and Scissors gestures in real time from a webcam or video feed. The system should process frames continuously, draw bounding boxes around detected hands, and maintain a live game score.
 ---
 
 ## 🎯 openCV task Objectives
 
-- [OpenCV Task pdf](data/openCV%20task.pdf) → Contains objectives and hints for openCV task
+- [OpenCV Task pdf](data/openCV%20task.pdf) → Contains objectives and suggetions for openCV task
 - [football clip](data/footballvideo.mp4) → the video on which you need to perform your task
 
 ---
@@ -46,7 +47,7 @@ A concise OpenCV project: develop a computer-vision system to detect football pl
 
 ---
 
-## Important Notes
+## ⚠️Important Notes
 
 - The primary objective is to detect and draw bounding boxes around the football and all visible players.
 - Team classification and player counting are additional requirements.
@@ -55,51 +56,12 @@ A concise OpenCV project: develop a computer-vision system to detect football pl
 
 ---
 
----
-
-# ✊✋✌️ Task — YOLO (Rock-Paper-Scissors Detection & Scorekeeper)
-
-A concise YOLO project: develop a computer-vision system to detect hands and classify Rock, Paper, and Scissors gestures in real time from a webcam or video feed. The system should process frames continuously, draw bounding boxes around detected hands, and maintain a live game score.
 
 ---
 
-## 🎯 Objectives
+## 🎯 Objectives Task — YOLO (Rock-Paper-Scissors Detection & Scorekeeper)
+- [OpenCV Task pdf](data/YOLO%20task.pdf) → Contains objectives and suggestions for YOLO task
 
-- Detect hands throughout the webcam or video feed.
-- Classify each detected gesture into `Rock`, `Paper`, or `Scissors`.
-- Draw bounding boxes around detected hands.
-- Distinguish valid hand gestures from background objects and non-gesture frames.
-- Track round outcomes and maintain a live score (Player vs. AI or 2-Player).
-- Process the video frame by frame and display the detection and score results.
-
----
-
-## Features to Implement
-
-### ✊✋✌️ Gesture Detection
-
-- Detect hands in each frame using a custom-trained YOLO model.
-- Filter detections using confidence and IoU thresholds to reduce false positives.
-- Handle variations in lighting, hand orientation, and left/right hands.
-- Draw a bounding box around each detected hand.
-- Display the gesture label (`Rock`, `Paper`, or `Scissors`) and confidence score above the bounding box.
-
-### 🧮 Scorekeeping & Round Logic
-
-- Buffer recent frame predictions (majority voting) to prevent single-frame flickering.
-- Implement a round state machine and cooldown timer so one gesture is not double-counted.
-- Determine the winner for each round using standard Rock-Paper-Scissors rules.
-- Support Player vs. AI scoring (or left-to-right hand sorting for 2-Player mode).
-- Allow resetting the score on demand (e.g., pressing `r`).
-
-### 📊 Detection Visualization
-
-- Display the live score (e.g., `You`, `AI`, `Ties`) on each frame.
-- Display the latest round outcome and current round status (`READY` / `COOLDOWN`).
-- Update bounding boxes smoothly as hands move.
-- Display the processed live webcam feed with all detection and score overlays.
-
----
 
 ## ⚙️ Implementation Requirements
 
@@ -123,6 +85,20 @@ A concise YOLO project: develop a computer-vision system to detect hands and cla
 
 ---
 
+
+## 📚 Resources
+
+- [Ultralytics YOLO Documentation](https://docs.ultralytics.com/)
+- [OpenCV Python Tutorial](https://youtu.be/oXlwWbU8l2o?si=fjuMKfss1f8XVmgw)
+
+---
+
+## ⚠️ Important Notes
+
+- Pretrained COCO models do not include `rock`, `paper`, or `scissors` classes, so fine-tuning on a custom or public hand-gesture dataset is required.
+- Include diverse backgrounds, lighting conditions, hand angles, and negative (no-hand) samples in the dataset to improve generalization.
+- Prioritize stable gesture locking and accurate scorekeeping over raw frame rate.
+---
 ## 📝 Deliverables
 
 1) A working Python script or notebook that:
@@ -150,16 +126,15 @@ A concise YOLO project: develop a computer-vision system to detect hands and cla
 - Displays or saves the processed video feed.
 
 ---
+## 🛠️ Folder Structure  
 
-## 📚 Resources
-
-- [Ultralytics YOLO Documentation](https://docs.ultralytics.com/)
-- [OpenCV Python Tutorial](https://youtu.be/oXlwWbU8l2o?si=fjuMKfss1f8XVmgw)
-
+```
+YourRepoName/
+├── Task_6/
+│   ├── OpenCV/
+│   │   └── football_detection.py        # (or .ipynb)
+│   └── YOLO/
+│       └── rps_detection.py             # (or .ipynb)
+```
 ---
-
-## ⚠️ Important Notes
-
-- Pretrained COCO models do not include `rock`, `paper`, or `scissors` classes, so fine-tuning on a custom or public hand-gesture dataset is required.
-- Include diverse backgrounds, lighting conditions, hand angles, and negative (no-hand) samples in the dataset to improve generalization.
-- Prioritize stable gesture locking and accurate scorekeeping over raw frame rate.
+📌 **Deadline:** **[4th january]**
