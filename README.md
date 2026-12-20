@@ -92,6 +92,7 @@ A concise YOLO project: develop a computer-vision system to detect hands and cla
 
 - [Ultralytics YOLO Documentation](https://docs.ultralytics.com/)
 - [OpenCV Python Tutorial](https://youtu.be/oXlwWbU8l2o?si=fjuMKfss1f8XVmgw)
+- [YOLO Custom Object Detection Tutorial](https://www.youtube.com/watch?v=4q4GMu0vw_c&t=0s) — Refer to the video up to **10:41** for the relevant concepts.
 
 ---
 
