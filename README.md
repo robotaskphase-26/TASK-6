@@ -5,9 +5,9 @@
 </p>
 
 
-A concise OpenCV project: develop a computer-vision system to detect football players and the football in the provided video. The system should process the video frame by frame and draw bounding boxes around all detected players and the ball.
+Open CV - Develop a computer-vision system to detect football players and the football in the provided video. The system should process the video frame by frame and draw bounding boxes around all detected players and the ball.
 
-A concise YOLO project: develop a computer-vision system to detect hands and classify Rock, Paper, and Scissors gestures in real time from a webcam or video feed. The system should process frames continuously, draw bounding boxes around detected hands, and maintain a live game score.
+YOLO - Develop a computer-vision system to detect hands and classify Rock, Paper, and Scissors gestures in real time from a webcam or video feed. The system should process frames continuously, draw bounding boxes around detected hands, and maintain a live game score.
 
 ---
 
@@ -98,7 +98,7 @@ A concise YOLO project: develop a computer-vision system to detect hands and cla
 
 ## ⚠️ Important Notes
 
-- Pretrained COCO models do not include `rock`, `paper`, or `scissors` classes, so fine-tuning on a custom or public hand-gesture dataset is required.
+- Train your own model using your own pictures. Do not use any pre-existing model or dataset. Click photos and annotate the data yourself.
 - Include diverse backgrounds, lighting conditions, hand angles, and negative (no-hand) samples in the dataset to improve generalization.
 - Ensure that training and validation datasets contain diverse and representative samples.
 - Do not use the same images in both training and validation splits.
@@ -129,6 +129,7 @@ A concise YOLO project: develop a computer-vision system to detect hands and cla
 - Displays labels and confidence scores for each detected gesture.
 - Evaluates round outcomes and updates the scoreboard in real time.
 - Displays or saves the processed video feed.
+- The dataset of photos and the weights file (Do not push them on your repository, keep them in a folder on your device)
 
 ---
 ## 🛠️ Folder Structure  
